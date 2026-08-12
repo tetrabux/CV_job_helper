@@ -1,0 +1,6 @@
+pypdf
+pymupdf
+python-docx
+sentence-transformers
+numpy
+rank-bm25

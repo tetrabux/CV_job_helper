@@ -1,0 +1,100 @@
+==================================================
+JOB DESCRIPTION
+[Job Title]
+==================================================
+
+Recruiter:        [Recruiter / agency name]
+Client:           [Client or hiring company, or "Confidential" if not stated]
+Reference:        [Job reference number, if published]
+Source:           [Original job URL]
+
+--------------------------------------------------
+KEY DETAILS
+--------------------------------------------------
+Location:         [City / region / Remote]
+Workplace:        [Onsite / Hybrid / Remote]
+Employment type:  [Permanent / Contract / Full-time / Self-employed]
+Salary:           [Range + currency + period, note commission/bonus if any]
+Category:         [Sector / function]
+
+--------------------------------------------------
+ROLE OVERVIEW
+--------------------------------------------------
+[2-4 short paragraphs. Who the client is and why they're hiring, what the
+role does day to day, and where it sits in the organisation. Written as
+prose, not bullets.]
+
+--------------------------------------------------
+KEY RESPONSIBILITIES
+--------------------------------------------------
+- [Responsibility]
+- [Responsibility]
+- [Responsibility]
+- [Add as many as the advert lists]
+
+--------------------------------------------------
+REQUIREMENTS
+--------------------------------------------------
+- [Essential experience / qualification]
+- [Essential experience / qualification]
+- [Essential experience / qualification]
+
+DESIRABLE
+- [Nice-to-have experience or qualification]
+- [Nice-to-have experience or qualification]
+
+--------------------------------------------------
+TECH / SKILLS SUMMARY (quick reference)
+--------------------------------------------------
+[Key skills, tools or product areas separated by pipes | like this | for fast
+scanning and CV keyword matching]
+
+--------------------------------------------------
+WHAT THE CLIENT OFFERS
+--------------------------------------------------
+- [Salary / package detail]
+- [Working pattern]
+- [Benefit or selling point]
+- [Benefit or selling point]
+
+--------------------------------------------------
+HOW TO APPLY
+--------------------------------------------------
+[Application route, accepted CV formats, contact details or deadline.]
+
+--------------------------------------------------
+Note: This file is a structured summary of the published advert, written for
+internal use. Refer to the source URL for the original wording.
+==================================================
+
+
+==================================================
+NOTES ON USING THIS TEMPLATE
+==================================================
+
+SECTION RULES
+- Headings stay fixed so files are consistent and greppable across roles.
+- Drop a section entirely if the advert has nothing for it, rather than
+  leaving placeholder text in place.
+- "DESIRABLE" is a sub-block inside REQUIREMENTS, not its own section.
+- Where a role has a strong "why join" pitch, that content belongs under
+  WHAT THE CLIENT OFFERS.
+
+FORMATTING RULES
+- Plain ASCII only, no markdown, so it renders the same everywhere.
+- Body text wrapped at roughly 75 characters.
+- "=" line for the title block and the closing line; "-" line for sections.
+- Bullets use "- " and wrap with two-space indentation on continuation lines.
+- Currency written as "GBP 90,000 - 120,000" rather than symbols, to avoid
+  encoding issues in plain text.
+
+FILE NAMING
+  Job_Title_CompanyOrAgency.txt
+  e.g. AI_Technical_Lead_167Solutions.txt
+  Underscores instead of spaces; keep the title as published.
+
+ACCURACY
+- Never invent detail the advert doesn't contain.
+- Where pay is variable (commission, self-employed, OTE), label it as
+  indicative rather than presenting it as a fixed salary.
+==================================================

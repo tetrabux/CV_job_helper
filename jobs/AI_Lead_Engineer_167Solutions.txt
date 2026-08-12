@@ -1,0 +1,76 @@
+==================================================
+JOB DESCRIPTION
+AI Lead Engineer
+==================================================
+
+Recruiter:        167 Solutions (Recruitment & Consulting)
+Reference:        LS-20260619-002
+Source:           https://www.167solutions.com/jobs/ai-lead-engineer
+
+--------------------------------------------------
+KEY DETAILS
+--------------------------------------------------
+Location:         London
+Workplace:        Hybrid
+Employment type:  Full-time
+Salary:           GBP 90,000 - 120,000 per year
+Category:         Technology / Applied AI Engineering
+
+--------------------------------------------------
+ROLE OVERVIEW
+--------------------------------------------------
+A lead engineering position with hands-on technical ownership of applied AI
+systems. The AI Lead Engineer guides the design, build and delivery of
+applied AI products, covering architecture decisions, engineering standards,
+model integration, and day-to-day collaboration with product and business
+teams.
+
+--------------------------------------------------
+KEY RESPONSIBILITIES
+--------------------------------------------------
+- Lead engineering delivery for AI-enabled products and platforms
+- Set technical direction across architecture, tooling and implementation
+  standards
+- Build and review production-quality services, integrations and model
+  workflows
+- Partner with product teams to turn AI opportunities into deliverable
+  features
+- Coach engineers and improve delivery practices across the team
+
+--------------------------------------------------
+REQUIREMENTS
+--------------------------------------------------
+- Strong software engineering background with recent applied AI delivery
+- Experience across Python, APIs, cloud platforms, data pipelines or ML
+  services
+- Ability to lead technical decisions while staying hands-on
+- Understanding of LLMs, model evaluation, observability and responsible AI
+  practices
+- Clear communication with both technical and non-technical stakeholders
+
+--------------------------------------------------
+TECH / SKILLS SUMMARY (quick reference)
+--------------------------------------------------
+Python | APIs | cloud platforms | data pipelines | ML services | LLMs |
+model evaluation | observability | responsible AI | architecture &
+engineering standards | team coaching
+
+--------------------------------------------------
+WHAT THE CLIENT OFFERS
+--------------------------------------------------
+- Lead role carrying strong technical ownership
+- Hybrid working model
+- Opportunity to build practical AI systems used by real stakeholders
+- Collaborative product and engineering environment
+
+--------------------------------------------------
+HOW TO APPLY
+--------------------------------------------------
+Apply through the 167 Solutions job page. Applications can be submitted via
+the website form, WhatsApp or Telegram. CVs accepted in PDF, DOC or DOCX up
+to 10MB.
+
+--------------------------------------------------
+Note: This file is a structured summary of the published advert, written for
+internal use. Refer to the source URL for the original wording.
+==================================================

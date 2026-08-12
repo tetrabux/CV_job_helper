@@ -1,0 +1,109 @@
+==================================================
+JOB DESCRIPTION
+Senior Forward Deployment Engineer
+==================================================
+
+Recruiter:        167 Solutions (Recruitment & Consulting)
+Reference:        167-SFDE-001
+Source:           https://www.167solutions.com/jobs/senior-forward-deployment-engineer
+
+--------------------------------------------------
+KEY DETAILS
+--------------------------------------------------
+Location:         UK / Remote
+Workplace:        Remote (hybrid options available)
+Employment type:  Permanent
+Salary:           GBP 70,000 - 100,000 per year
+Category:         Technology / Software Engineering
+
+--------------------------------------------------
+ROLE OVERVIEW
+--------------------------------------------------
+167 Solutions is a specialist recruitment and consulting business connecting
+talent with organisations across AI, technology, finance, HR and sales.
+
+The Senior Forward Deployment Engineer leads technically complex customer
+engagements from discovery through to production. The role involves working
+closely with senior stakeholders, uncovering high-value operational problems
+and turning them into secure, scalable software solutions.
+
+This is a hands-on senior engineering position. The successful candidate will
+set technical direction, make pragmatic architecture decisions, write
+production code and guide other engineers while maintaining strong customer
+relationships. Insight gathered in the field feeds back into product and
+platform priorities.
+
+--------------------------------------------------
+KEY RESPONSIBILITIES
+--------------------------------------------------
+- Lead customer discovery, technical scoping and solution design for complex
+  deployments
+- Own delivery from early prototype through production launch, adoption and
+  iteration
+- Design and build APIs, data pipelines, user-facing applications,
+  integrations and automation
+- Establish robust engineering practices across security, testing,
+  observability, CI/CD and documentation
+- Navigate customer infrastructure, data and governance constraints while
+  keeping delivery moving
+- Diagnose critical issues in live environments and lead resolution across
+  technical and stakeholder teams
+- Mentor engineers, review designs and code, and raise delivery quality
+  across engagements
+- Convert recurring customer needs into reusable product and platform
+  capabilities
+- Communicate technical trade-offs, risks and delivery plans clearly to
+  senior stakeholders
+
+--------------------------------------------------
+REQUIREMENTS
+--------------------------------------------------
+- Strong senior-level software engineering experience delivering production
+  systems end to end
+- Deep hands-on experience with an open-source stack such as Python, FastAPI
+  or Django, TypeScript, React, PostgreSQL, Linux, Git, Docker and Kubernetes
+- Proven experience designing APIs, distributed services, data integrations
+  and cloud-native applications
+- Strong knowledge of cloud infrastructure, CI/CD, observability, automated
+  testing and secure engineering practices
+- Experience leading customer-facing technical engagements where requirements
+  may be ambiguous or change rapidly
+- Ability to make sound architecture decisions while staying pragmatic and
+  delivery focused
+- Experience mentoring engineers and influencing technical standards without
+  losing hands-on involvement
+
+DESIRABLE
+- Open-source AI/ML frameworks, LLM deployment, retrieval systems, data
+  engineering or workflow automation
+
+--------------------------------------------------
+TECH / SKILLS SUMMARY (quick reference)
+--------------------------------------------------
+Python | FastAPI / Django | TypeScript | React | PostgreSQL | Linux | Git |
+Docker | Kubernetes | APIs & distributed services | cloud infrastructure |
+CI/CD | observability | automated testing | secure engineering |
+LLM deployment & retrieval systems (desirable)
+
+--------------------------------------------------
+WHAT THE CLIENT OFFERS
+--------------------------------------------------
+- Salary of GBP 70,000 to 100,000 per year, depending on experience
+- UK remote and hybrid working options
+- Senior ownership of technically challenging, high-impact customer
+  deployments
+- Opportunity to shape engineering standards, platform direction and team
+  capability
+- Exposure to modern open-source technologies and applied AI delivery
+
+--------------------------------------------------
+HOW TO APPLY
+--------------------------------------------------
+Apply through the 167 Solutions job page. Applications can be submitted via
+the website form, WhatsApp or Telegram. CVs accepted in PDF, DOC or DOCX up
+to 10MB.
+
+--------------------------------------------------
+Note: This file is a structured summary of the published advert, written for
+internal use. Refer to the source URL for the original wording.
+==================================================

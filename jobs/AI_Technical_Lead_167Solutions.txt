@@ -1,0 +1,106 @@
+==================================================
+JOB DESCRIPTION
+AI Technical Lead
+==================================================
+
+Recruiter:        167 Solutions (Recruitment & Consulting)
+Client:           A global organisation undergoing significant AI transformation
+Source:           https://www.167solutions.com/jobs/ai-technical-lead
+
+--------------------------------------------------
+KEY DETAILS
+--------------------------------------------------
+Location:         UK-based (listed as Worldwide / Remote-UK)
+Workplace:        Fully remote, with occasional travel to client sites
+Employment type:  Permanent, full-time
+Salary:           GBP 90,000 - 125,000 per year
+Category:         AI Engineering / Technical Leadership
+
+--------------------------------------------------
+ROLE OVERVIEW
+--------------------------------------------------
+This role bridges business strategy and technical delivery. The AI Technical
+Lead sets direction while staying hands-on across solution design,
+architecture and engineering. Responsibilities include shaping AI roadmaps,
+defining standards and governance, and leading technical delivery of
+enterprise AI and generative AI programmes.
+
+In practice the work involves partnering with senior stakeholders to convert
+business problems into workable AI solutions, building production-ready
+applications with modern open source AI frameworks, and providing technical
+leadership to a mixed group of AI engineers, software developers and data
+teams. Close collaboration is expected with architects, engineering teams,
+cloud and DevOps colleagues, and executive leadership, so the ability to
+switch between deep technical detail and plain business conversation is
+important.
+
+--------------------------------------------------
+KEY RESPONSIBILITIES
+--------------------------------------------------
+- Lead technical delivery of enterprise AI and generative AI programmes
+- Design scalable AI architectures fit for large enterprise environments
+- Work with senior business stakeholders to translate challenges into AI
+  solutions
+- Define AI strategy, standards, governance and best practice
+- Build production-ready AI applications using modern open source AI
+  frameworks
+- Provide technical leadership across AI engineers, software developers and
+  data teams
+- Design Retrieval Augmented Generation (RAG) solutions and intelligent AI
+  agents
+- Assess emerging AI technologies and recommend adoption where it makes sense
+- Ensure AI platforms meet security, compliance and responsible AI
+  requirements
+- Support solution architecture, technical documentation and design reviews
+- Mentor engineers and raise engineering standards across the AI function
+- Collaborate with cloud, infrastructure and DevOps teams to deploy scalable
+  AI solutions
+
+--------------------------------------------------
+REQUIREMENTS
+--------------------------------------------------
+- Demonstrated experience leading enterprise AI or machine learning projects
+- Strong hands-on software engineering background
+- Experience building production-grade generative AI solutions
+- Commercial experience with large language models (LLMs)
+- Solid understanding of Retrieval Augmented Generation (RAG)
+- Experience developing AI agents and multi-agent workflows
+- Prompt engineering expertise
+- Python development experience
+- API development and systems integration
+- Experience with vector databases
+- Knowledge of Model Context Protocol (MCP)
+- Experience deploying AI applications into enterprise environments
+- Excellent stakeholder management and communication, including presenting to
+  executive and non-technical audiences
+
+--------------------------------------------------
+TECH / SKILLS SUMMARY (quick reference)
+--------------------------------------------------
+Python | LLMs | RAG | AI agents & multi-agent workflows | prompt engineering |
+vector databases | MCP | APIs & systems integration | open source AI
+frameworks | cloud & DevOps collaboration | AI governance and responsible AI
+
+--------------------------------------------------
+WHAT THE CLIENT OFFERS
+--------------------------------------------------
+- Basic salary of GBP 90,000 - 125,000
+- Fully remote, UK-based role
+- Occasional travel to client sites
+- Real influence over enterprise AI strategy and direction
+- Exposure to generative AI, LLMs, RAG and modern open source AI tooling
+- Collaborative engineering culture with strong technical peers
+- Genuine career progression
+- Comprehensive benefits package
+
+--------------------------------------------------
+HOW TO APPLY
+--------------------------------------------------
+Apply through the 167 Solutions job page. Applications can be submitted via
+the website form, WhatsApp or Telegram. CVs accepted in PDF, DOC or DOCX up
+to 10MB.
+
+--------------------------------------------------
+Note: This file is a structured summary of the published advert, written for
+internal use. Refer to the source URL for the original wording.
+==================================================

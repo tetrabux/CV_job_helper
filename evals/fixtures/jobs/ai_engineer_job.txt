@@ -1,0 +1,12 @@
+AI Engineer
+
+We are hiring an AI Engineer to build production machine learning and LLM
+systems.
+
+Requirements
+- Strong Python.
+- Machine learning and deep learning experience.
+- Experience with LLMs, RAG, and vector databases.
+- Prompt engineering.
+- Deploying models with Docker and AWS.
+- FastAPI and MLOps a plus.

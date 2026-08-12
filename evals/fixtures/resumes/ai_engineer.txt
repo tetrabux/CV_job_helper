@@ -1,0 +1,19 @@
+Alex Carter
+Email: alex@example.com
+Phone: +44 7000 111222
+
+Summary
+AI engineer building machine learning and NLP systems in production.
+
+Skills
+Python, PyTorch, machine learning, deep learning, NLP, LLMs, RAG,
+transformers, embeddings, vector search, FAISS, prompt engineering,
+Docker, AWS, FastAPI, MLOps, model deployment.
+
+Experience
+AI Engineer, DataWorks (2022 to present)
+- Built a retrieval augmented generation assistant with a vector database.
+- Fine-tuned transformer models and deployed them with Docker on AWS.
+
+Education
+BSc Computer Science
